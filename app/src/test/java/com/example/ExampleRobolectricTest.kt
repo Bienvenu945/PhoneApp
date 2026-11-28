@@ -89,12 +89,15 @@ class ExampleRobolectricTest {
       }
     }
 
+    composeTestRule.waitForIdle()
     composeTestRule.onNodeWithTag("dial_key_0").performClick()
     composeTestRule.onNodeWithTag("dial_key_6").performClick()
     composeTestRule.onNodeWithTag("dial_key_1").performClick()
+    composeTestRule.waitForIdle()
     assertEquals("061", currentNumber)
 
     composeTestRule.onNodeWithTag("dialer_backspace_btn").assertIsDisplayed().performClick()
+    composeTestRule.waitForIdle()
     assertEquals("06", currentNumber)
   }
 
