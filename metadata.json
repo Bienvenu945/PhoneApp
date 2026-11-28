@@ -1,0 +1,6 @@
+{
+  "name": "Obsidian Phone",
+  "description": "Application Téléphone et Contacts Android au design Liquid Glass noir pur, numérotation T9, rôle téléphone par défaut, outils contacts et rappels privés.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

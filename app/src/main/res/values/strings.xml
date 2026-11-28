@@ -1,0 +1,212 @@
+<resources>
+    <string name="app_name">Obsidian Phone</string>
+    <string name="app_tagline">Black. Fluid. Precise.</string>
+
+    <!-- Navigation -->
+    <string name="nav_dialer">Clavier</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_recents">Récents</string>
+    <string name="nav_tools">Outils</string>
+
+    <!-- Common -->
+    <string name="action_call">Appeler</string>
+    <string name="action_message">Message</string>
+    <string name="action_copy">Copier</string>
+    <string name="action_paste">Coller</string>
+    <string name="action_share">Partager</string>
+    <string name="action_edit">Modifier</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_confirm">Confirmer</string>
+    <string name="action_close">Fermer</string>
+    <string name="action_back">Retour</string>
+    <string name="action_grant_permission">Autoriser</string>
+    <string name="action_open_settings">Paramètres Android</string>
+    <string name="copied_to_clipboard">Numéro copié dans le presse-papiers</string>
+    <string name="unknown_number">Numéro non enregistré</string>
+    <string name="no_results">Aucun résultat</string>
+    <string name="loading">Chargement…</string>
+
+    <!-- Dialer -->
+    <string name="dialer_placeholder">Composer un numéro</string>
+    <string name="dialer_add_contact">Ajouter aux contacts</string>
+    <string name="dialer_incomplete_warning">Ce numéro semble court ou incomplet</string>
+    <string name="dialer_confirm_title">Confirmer l’appel</string>
+    <string name="dialer_confirm_body">Voulez-vous appeler %1$s ?</string>
+    <string name="dialer_sim_system">SIM par défaut</string>
+    <string name="dialer_backspace">Effacer un chiffre</string>
+    <string name="dialer_clear_all">Tout effacer</string>
+    <string name="dialer_emergency_badge">Urgence</string>
+    <string name="dialer_t9_matches">Suggestions</string>
+
+    <!-- Contacts -->
+    <string name="contacts_search_hint">Rechercher un nom ou numéro</string>
+    <string name="contacts_favorites">Favoris</string>
+    <string name="contacts_frequent">Fréquents</string>
+    <string name="contacts_frequent_info">Classés selon l’historique d’interactions Android local</string>
+    <string name="contacts_all">Répertoire</string>
+    <string name="contacts_new">Nouveau contact</string>
+    <string name="contacts_empty">Aucun contact trouvé</string>
+    <string name="contacts_permission_title">Accès aux contacts requis</string>
+    <string name="contacts_permission_desc">Autorisez la lecture des contacts pour afficher votre répertoire localement. Aucune donnée ne quitte l’appareil.</string>
+    <string name="contacts_reorder_favorites">Réorganiser</string>
+
+    <!-- Contact Detail & Editor -->
+    <string name="contact_numbers">Numéros</string>
+    <string name="contact_preferred">Préféré</string>
+    <string name="contact_emails">E-mails</string>
+    <string name="contact_organization">Organisation</string>
+    <string name="contact_address">Adresse</string>
+    <string name="contact_private_note">Note personnelle locale</string>
+    <string name="contact_private_note_hint">Note privée stockée uniquement sur cet appareil (exclue des exports VCF)…</string>
+    <string name="contact_history">Historique associé</string>
+    <string name="contact_reminders">Rappels de suivi</string>
+    <string name="contact_add_reminder">Planifier un rappel</string>
+    <string name="contact_delete_confirm">Supprimer ce contact du répertoire Android ?</string>
+    <string name="contact_first_name">Prénom</string>
+    <string name="contact_last_name">Nom</string>
+    <string name="contact_phone_label">Numéro de téléphone</string>
+    <string name="contact_email_label">Adresse e-mail</string>
+    <string name="contact_org_label">Entreprise / Titre</string>
+    <string name="contact_addr_label">Adresse postale</string>
+    <string name="contact_add_number">Ajouter un numéro</string>
+    <string name="contact_system_editor">Éditeur système</string>
+
+    <!-- Recents -->
+    <string name="recents_search_hint">Filtrer par nom ou numéro</string>
+    <string name="recents_filter_all">Tous</string>
+    <string name="recents_filter_missed">Manqués</string>
+    <string name="recents_filter_incoming">Entrants</string>
+    <string name="recents_filter_outgoing">Sortants</string>
+    <string name="recents_period_all">Tout</string>
+    <string name="recents_period_today">Aujourd’hui</string>
+    <string name="recents_period_7d">7 jours</string>
+    <string name="recents_period_30d">30 jours</string>
+    <string name="recents_period_custom">Période</string>
+    <string name="recents_empty">Aucun appel enregistré pour ces critères</string>
+    <string name="recents_permission_title">Accès au journal d’appels</string>
+    <string name="recents_permission_desc">Autorisez l’accès au journal d’appels pour consulter, filtrer et regrouper votre historique localement.</string>
+    <string name="call_type_incoming">Entrant</string>
+    <string name="call_type_outgoing">Sortant</string>
+    <string name="call_type_missed">Manqué</string>
+    <string name="call_type_rejected">Rejeté</string>
+    <string name="call_type_blocked">Bloqué</string>
+    <string name="call_stats_title">Statistiques contact</string>
+    <string name="call_stats_total">Appels</string>
+    <string name="call_stats_duration">Durée cumulée</string>
+    <string name="call_stats_missed">Manqués à rappeler</string>
+
+    <!-- Call Detail & Blocking -->
+    <string name="call_detail_title">Détails de l’appel</string>
+    <string name="call_detail_create_contact">Créer un contact</string>
+    <string name="call_detail_add_existing">Ajouter à un contact</string>
+    <string name="call_detail_block">Bloquer ce numéro</string>
+    <string name="call_detail_unblock">Débloquer ce numéro</string>
+    <string name="call_detail_mark_spam">Marquer comme indésirable</string>
+    <string name="block_confirm_title">Bloquer le numéro</string>
+    <string name="block_system_desc">Ce numéro sera ajouté au blocage système Android (rôle Téléphone par défaut actif).</string>
+    <string name="block_local_desc">Sans le rôle Téléphone par défaut, ce numéro sera inscrit uniquement dans votre liste locale de numéros indésirables.</string>
+
+    <!-- In-Call & Post-Call -->
+    <string name="incall_ringing">Appel entrant…</string>
+    <string name="incall_dialing">Numérotation…</string>
+    <string name="incall_connecting">Connexion…</string>
+    <string name="incall_active">En cours</string>
+    <string name="incall_holding">En attente</string>
+    <string name="incall_ended">Appel terminé</string>
+    <string name="incall_answer">Répondre</string>
+    <string name="incall_decline">Refuser</string>
+    <string name="incall_hangup">Raccrocher</string>
+    <string name="incall_mute">Muet</string>
+    <string name="incall_speaker">Haut-parleur</string>
+    <string name="incall_keypad">Clavier</string>
+    <string name="incall_hold">Attente</string>
+    <string name="incall_note">Note</string>
+    <string name="incall_reminder">Rappel</string>
+    <string name="incall_swap">Permuter</string>
+    <string name="incall_unsupported">Indisponible</string>
+    <string name="postcall_title">Résumé d’appel</string>
+    <string name="notif_channel_incoming">Appels entrants</string>
+    <string name="notif_channel_ongoing">Appel en cours</string>
+    <string name="notif_channel_reminders">Rappels de suivi</string>
+
+    <!-- Tools Hub -->
+    <string name="tools_title">Outils &amp; Gestion</string>
+    <string name="tools_default_dialer_active">Application Téléphone par défaut active</string>
+    <string name="tools_default_dialer_inactive">Définir comme Téléphone par défaut</string>
+    <string name="tools_default_dialer_desc">Requis pour l’écran d’appel intégré, le contrôle d’appel et le blocage système Android.</string>
+    <string name="tools_contacts_mgmt">Gestion des contacts</string>
+    <string name="tools_contacts_mgmt_desc">Doublons, fusion, import/export VCF, sauvegarde et QR code</string>
+    <string name="tools_protection">Protection &amp; blocage</string>
+    <string name="tools_protection_desc">Numéros bloqués et liste personnelle d’indésirables</string>
+    <string name="tools_reminders">Rappels de suivi</string>
+    <string name="tools_reminders_desc">Suivis téléphoniques planifiés et notifications locales</string>
+    <string name="tools_settings">Paramètres</string>
+    <string name="tools_settings_desc">Apparence Liquid Glass, comportement et permissions</string>
+    <string name="tools_about">À propos</string>
+    <string name="tools_about_desc">Présentation de l’application, développeur et contact</string>
+
+    <!-- Contact Management -->
+    <string name="mgmt_tab_duplicates">Doublons</string>
+    <string name="mgmt_tab_vcf">VCF &amp; Backup</string>
+    <string name="mgmt_tab_qr">QR Code</string>
+    <string name="mgmt_scan_duplicates">Analyser les doublons</string>
+    <string name="mgmt_no_duplicates">Aucun doublon détecté</string>
+    <string name="mgmt_merge_preview">Prévisualiser la fusion</string>
+    <string name="mgmt_merge_confirm">Fusionner les fiches</string>
+    <string name="mgmt_export_vcf">Exporter en VCF (.vcf)</string>
+    <string name="mgmt_import_vcf">Importer un fichier VCF</string>
+    <string name="mgmt_export_backup">Sauvegarde privée (.json)</string>
+    <string name="mgmt_import_backup">Restaurer une sauvegarde (.json)</string>
+    <string name="mgmt_backup_privacy_note">La sauvegarde JSON inclut vos favoris, notes privées, rappels, liste spam et préférences. Stockez ce fichier en lieu sûr.</string>
+    <string name="mgmt_qr_generate">Générer QR vCard</string>
+    <string name="mgmt_qr_scan">Scanner un QR vCard</string>
+
+    <!-- Reminders -->
+    <string name="reminders_upcoming">À venir</string>
+    <string name="reminders_overdue">En retard</string>
+    <string name="reminders_completed">Terminés</string>
+    <string name="reminders_empty">Aucun rappel dans cette section</string>
+    <string name="reminders_new">Nouveau rappel</string>
+    <string name="reminders_snooze_1h">Reporter +1h</string>
+    <string name="reminders_complete">Terminer</string>
+
+    <!-- Settings & About -->
+    <string name="settings_appearance">Apparence</string>
+    <string name="settings_surface_mode">Fond d’écran</string>
+    <string name="settings_surface_amoled">Noir AMOLED (#000000)</string>
+    <string name="settings_surface_obsidian">Obsidian (#050607)</string>
+    <string name="settings_surface_light">Clair Glacier (#F3F6FA)</string>
+    <string name="settings_glass_intensity">Intensité Liquid Glass</string>
+    <string name="settings_glass_subtle">Discrète</string>
+    <string name="settings_glass_balanced">Équilibrée</string>
+    <string name="settings_glass_accentuated">Accentuée</string>
+    <string name="settings_accent">Couleur d’accent</string>
+    <string name="settings_digit_scale">Taille des chiffres</string>
+    <string name="settings_avatar_style">Style des avatars</string>
+    <string name="settings_reduced_transparency">Transparence réduite</string>
+    <string name="settings_reduced_motion">Animations réduites</string>
+    <string name="settings_behavior">Comportement</string>
+    <string name="settings_start_tab">Écran initial</string>
+    <string name="settings_haptics">Vibrations / haptique</string>
+    <string name="settings_confirm_call">Confirmation avant appel</string>
+    <string name="settings_t9">Recherche T9</string>
+    <string name="settings_frequent">Contacts fréquents</string>
+    <string name="settings_postcall">Résumé après appel</string>
+    <string name="settings_reminders_enabled">Rappels de suivi</string>
+    <string name="settings_permissions">Permissions &amp; Rôles</string>
+    <string name="settings_about">À propos &amp; Capacités appareil</string>
+
+    <!-- About -->
+    <string name="about_title">À propos</string>
+    <string name="about_description">Application native de téléphonie et gestion des contacts conçue avec l’esthétique Liquid Glass (AMOLED, Obsidian et Clair Glacier), 100 % locale et sans télémétrie.</string>
+    <string name="about_contact_section">Développeur &amp; Contact</string>
+    <string name="about_email_label">E-mail</string>
+    <string name="about_phone_label">Contact</string>
+    <string name="about_developer_email">bienvenukalenga07@gmail.com</string>
+    <string name="about_developer_phone">+243 83 244 12 50</string>
+    <string name="about_email_copied">E-mail copié dans le presse-papiers</string>
+    <string name="about_capabilities_section">Appareil &amp; Confidentialité</string>
+    <string name="about_privacy_badge">100 % local · Sans publicité · Sans télémétrie · Sans envoi cloud.</string>
+</resources>

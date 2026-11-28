@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_black">#FF000000</color>
+    <color name="obsidian_surface">#FF050607</color>
+    <color name="obsidian_glass">#FF14171A</color>
+    <color name="obsidian_ice_blue">#FF8EA9C2</color>
+    <color name="obsidian_ice_white">#FFF0F3F6</color>
+</resources>
